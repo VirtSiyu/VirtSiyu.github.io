@@ -1,278 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Siyu Huang · XR Researcher at Purdue</title>
+  <meta name="description" content="Siyu Huang is a Ph.D. student in Computer Science at Purdue University, building extended reality systems for remote collaboration and hybrid learning.">
+  <meta property="og:title" content="Siyu Huang">
+  <meta property="og:description" content="Ph.D. student at Purdue University working on extended reality for remote collaboration.">
+  <meta property="og:image" content="https://siyuhuang.com/assets/img/og.jpg">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#FF5733">
+  <script>document.documentElement.classList.add('js')</script>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 
-    <link rel="stylesheet" href="assets/css/styles.css">
-
-    <!-- =====BOX ICONS===== -->
-    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
-
-    <title>Siyu Huang</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
 </head>
 
 <body>
-    <!--===== HEADER =====-->
-    <header class="l-header">
-        <nav class="nav bd-grid">
-            <div>
-                <a href="#" class="nav__logo">Siyu</a>
-            </div>
+  <a class="skip" href="#main">Skip to content</a>
 
-            <div class="nav__menu" id="nav-menu">
-                <ul class="nav__list">
-                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
-                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
-                    <li class="nav__item"><a href="#publications" class="nav__link">Publications</a></li>
-                    <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
-                    <!-- <li class="nav__item"><a href="#work" class="nav__link">Projects</a></li> -->
-                    <!-- <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li> -->
-                </ul>
-            </div>
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <nav class="nav wrap">
+      <a href="#top" class="brand" aria-label="Siyu Huang, home">
+        <span class="brand__mark" aria-hidden="true"></span>
+        <span class="brand__name">Siyu Huang</span>
+      </a>
+      <ul class="nav__list">
+        <li><a class="nav__link" href="#about">About</a></li>
+        <li><a class="nav__link" href="#publications">Publications</a></li>
+        <li><a class="nav__link" href="#contact">Contact</a></li>
+        <li><a class="nav__cta" href="Resume.pdf" target="_blank" rel="noopener">CV</a></li>
+      </ul>
+    </nav>
+  </header>
 
-            <div class="nav__toggle" id="nav-toggle">
-                <i class='bx bx-menu'></i>
-            </div>
-        </nav>
-    </header>
-
-    <main class="l-main">
-        <!--===== HOME =====-->
-        <section class="home bd-grid" id="home">
-            <div class="home__data">
-                <h1 class="home__title">Hi,<br>I am <span class="home__title-color">Siyu</span>
-                    <!-- <br> a Programmer,
-                    <br>a Game Designer, <br>a Gamer -->
-                </h1>
-
-                <!-- <a href="#" class="button">Contact</a> -->
-            </div>
-
-            <!-- <div class="home__social"> -->
-                <!-- <a href="https://www.wisc.edu" class="home__social-icon"><i class='bx bxl-linkedin'></i></a> -->
-                <!-- <a href="" class="home__social-icon"><i class='bx bxl-behance' ></i></a> -->
-                <!-- <a href="" class="home__social-icon"><i class='bx bxl-github'></i></a> -->
-            <!-- </div> -->
-
-            <div class="home__img">
-                <img src="assets/img/temp6.jpeg" alt="">
-            </div>
-        </section>
-
-        <!--===== ABOUT =====-->
-        <section class="about section " id="about">
-            <h2 class="section-title">About</h2>
-
-            <div class="about__container bd-grid">
-                <div class="about__img">
-                    <img src="assets/img/about.png" alt="">
-                </div>
-
-                <div>
-                    <!-- <h2 class="about__subtitle">I am Siyu</h2> -->
-                    <p class="about__text">I'm currently a PhD student at Purdue University.</p>
-                        <p class="about__text"> <a href="Resume.pdf" target="blank">My Resume</a></p>
-                </div>
-            </div>
-        </section>
-
-        <!--===== publications =====-->
-        <section class="publications section " id="publications">
-            <h2 class="section-title">Publications</h2>
-
-            <div class="publications__container bd-grid">
-                <!-- <div class="publications__img">
-                    <img src="assets/img/publications.png" alt="">
-                </div> -->
-
-                <div>
-                    <!-- <h2 class="publications__subtitle">Huang, S. and Popescu, V. “HyperXRC: Hybrid In-Person + Remote Extended Reality Classroom - A Design Study.” Accepted to IEEE Conference on Virtual Reality and 3D User Interfaces, 2024.</h2> -->
-                    <p>Huang, S. and Popescu, V. “HyperXRC: Hybrid In-Person + Remote Extended Reality Classroom - A Design Study.” Accepted to IEEE Conference on Virtual Reality and 3D User Interfaces, 2024.</p>
-                    <p class="publications__text"> <a href="HyperXRC_compressed.mp4" target="blank">video</a></p>
-                    <!-- <h2 class="publications__subtitle">Investigation on Data Visualization Accessibility in Video Games</h2>
-                    <p>Submitted to EuroVis 2022</p>
-                    <p class="publications__text"> <a href="EUROVIS22.pdf" target="blank">pdf</a></p> -->
-
-                    <br>
-                    <p>Huang, S. "Image Data Visualization Using T-SNE for Urban Pavement Disease Recognition." Journal of Physics: Conference Series. Vol. 2547. No. 1. IOP Publishing, 2023.</p>
-                    <!-- <h2 class="publications__subtitle">Image data visualization using t-SNE for Urban Pavement Disease Recognition</h2> -->
-                    <!-- <p>Accepted by CONFCDS 2022</p> -->
-                    <p class="publications__text"> <a href="https://iopscience.iop.org/article/10.1088/1742-6596/2547/1/012013/pdf" target="blank">pdf</a></p>
-                </div>
-            </div>
-        </section>
-
-        <!--===== SKILLS =====-->
-        <section class="skills section" id="skills">
-            <h2 class="section-title">Skills</h2>
-
-            <div class="skills__container bd-grid">
-                <div>
-                    <h2 class="skills__subtitle">Profesional Skills</h2>
-
-                    <!-- <p class="skills__text">While I keep improving my skills of programming during projects that I'm working on, I will
-                        focus on Unity in the first half of 2021.</p> -->
-                    <!-- HTML5 -->
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bxl-html5 skills__icon'></i>
-                            <span class="skills__name">HTML5</span>
-                        </div>
-                        <div class="skills__bar skills__html">
-
-                        </div>
-                        <div>
-                            <span class="skills__percentage"></span>
-                        </div>
-                    </div>
-                    <!-- java -->
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bx-code skills__icon'></i>
-                            <span class="skills__name">java</span>
-                        </div>
-                        <div class="skills__bar skills__java">
-
-                        </div>
-                        <div>
-                            <span class="skills__percentage"></span>
-                        </div>
-                    </div>
-                    <!-- javascript -->
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bxl-javascript skills__icon'></i>
-                            <span class="skills__name">JAVASCRIPT</span>
-                        </div>
-                        <div class="skills__bar skills__js">
-
-                        </div>
-                        <div>
-                            <span class="skills__percentage"></span>
-                        </div>
-                    </div>
-                    <!-- python -->
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <!-- <i class='bx bx-paint skills__icon'></i> -->
-                            <!-- <i class='bx bxl-python skills__icon'></i> -->
-                            <i class='bx bx-minus-back skills__icon'></i>
-                            <span class="skills__name">Python</span>
-                        </div>
-                        <div class="skills__bar skills__python">
-
-                        </div>
-                        <div>
-                            <span class="skills__percentage"></span>
-                        </div>
-                    </div>
-                    <!-- Unity -->
-                    <div class="skills__data">
-                        <div class="skills__names">
-                            <i class='bx bxl-codepen skills__icon'></i>
-                            <span class="skills__name">Unity game engine</span>
-                        </div>
-                        <div class="skills__bar skills__unity">
-
-                        </div>
-                        <div>
-                            <span class="skills__percentage"></span>
-                        </div>
-                    </div>
-                </div>
-
-                <div>
-                    <!-- <img src="assets/img/work4.jpg" alt="" class="skills__img"> -->
-                </div>
-            </div>
-        </section>
-
-        <!--===== Projects =====-->
-        <section class="work section" id="work">
-            <!-- <h2 class="section-title">Projects</h2> -->
-            <!-- the img dimension in this section is: -->
-            <!-- <div class="work__container bd-grid">
-                <div class="work__img">
-                    <a href="https://hyrulethug.itch.io/climb-up">
-                        <img src="assets/img/work1.png" alt=""></a>
-                    <div class="middle">
-                        <div class="text">Climb Up: <br>a platform game created using JavaScript library p5.</div>
-                    </div>
-                </div>
-                <div class="work__img">
-                    <a href="https://hyrulethug.itch.io/spike">
-                        <img src="assets/img/Spike.png" alt=""></a>
-                    <div class="middle">
-                        <div class="text">Spike: <br> a platform game created using JavaScript library p5.</div>
-                    </div>
-                </div>
-                <div class="work__img">
-                    <img src="assets/img/develop.png" alt="">
-                    <div class="middle">
-                        <div class="text">A first person game developed by Unity</div>
-                    </div>
-                </div>
-                <div class="work__img">
-                    <a href="http://siyuhuang.com/GlobalWarming/">
-                        <img src="assets/img/GlobalWarming.png" alt=""></a>
-                    <div class="middle">
-                        <div class="text">Global Warming Infographics: <br>an interactive visualization presenting the
-                            changes of world climate.</div>
-                    </div>
-                </div>
-                <div class="work__img">
-                    <img src="assets/img/ice.png" alt="">
-                    <div class="middle">
-                        <div class="text">Ice Cover Regression: <br>a gradient descent algorithm to predict the number
-                            of ice days in Madison
-                            for a future year based on past records.</div>
-                    </div>
-                </div>
-                <div class="work__img">
-                    <img src="assets/img/develop.png" alt="">
-                    <div class="middle">
-                        <div class="text">: <br></div>
-                    </div>
-                </div> -->
-            <!-- </div> -->
-        </section>
-
-        <!--===== CONTACT =====-->
-        <!-- <section class="contact section" id="contact">
-                <h2 class="section-title">Contact</h2>
-
-                <div class="contact__container bd-grid">
-                    <form action="" class="contact__form">
-                        <input type="text" placeholder="Name" class="contact__input">
-                        <input type="mail" placeholder="Email" class="contact__input">
-                        <textarea name="" id="" cols="0" rows="10" class="contact__input"></textarea>
-                        <input type="button" value="Enviar" class="contact__button button">
-                    </form>
-                </div>
-            </section> -->
-    </main>
-
-    <!--===== FOOTER =====-->
-    <footer class="footer">
-        <p class="footer__title">Siyu Huang</p>
-        <div class="footer__social">
-            <!-- <a href="#" class="footer__icon"><i class='bx bxl-facebook'></i></a> -->
-            <a href="Resume.pdf" class="footer__icon"><i class='bx bxl-linkedin'></i></a>
-            <!-- <a href="#" class="footer__icon"><i class='bx bxl-twitter'></i></a> -->
-            <!-- <a href="#" class="footer__icon"><i class='bx bxl-youtube'></i></a> -->
-            <!-- <a href="#" class="footer__icon"><i class='bx bxl-WeChat' ></i></a> -->
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero wrap" id="top">
+      <div class="hero__text">
+        <p class="eyebrow hero__in" style="--d:0">
+          <span class="pulse" aria-hidden="true"></span>
+          Ph.D. Candidate · Computer Science · Purdue University
+        </p>
+        <h1 class="hero__title hero__in" style="--d:1">
+          Hi, I'm <span class="hl">Siyu</span>.
+        </h1>
+        <p class="hero__lede hero__in" style="--d:2">
+          I build <strong>XR (Extended Reality)</strong> systems that bring remote people into physical spaces,
+          such as classrooms, study groups and shared workspaces, so that everyone gets a seat at the table.
+        </p>
+        <div class="hero__actions hero__in" style="--d:3">
+          <a class="btn btn--solid" href="#publications">
+            See publications
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+          </a>
+          <a class="btn btn--ghost" href="Resume.pdf" target="_blank" rel="noopener">Download CV</a>
         </div>
-        <p>&#169; 2026 copyright all rights reserved</p>
-    </footer>
+        <ul class="tags hero__in" style="--d:4" aria-label="Research interests">
+          <li>Virtual Reality</li>
+          <li>Mixed Reality</li>
+          <li>Remote Collaboration</li>
+          <li>HCI</li>
+          <li>Visualization</li>
+        </ul>
+      </div>
 
+      <figure class="hero__photo hero__in" style="--d:2">
+        <div class="hero__frame">
+          <img src="assets/img/cover-1200.jpg"
+               srcset="assets/img/cover-640.jpg 640w, assets/img/cover-1200.jpg 1200w, cover.jpg 2160w"
+               sizes="(max-width: 900px) 90vw, 520px"
+               width="1200" height="1200"
+               alt="Siyu Huang holding up a laptop that shows a black-and-white camera calibration checkerboard">
+        </div>
+        <span class="hero__checker" aria-hidden="true"></span>
+        <figcaption class="hero__badge">
+          <a href="https://www.cs.purdue.edu/xrlab/" target="_blank" rel="noopener">XR Lab</a>
+          <a href="https://www.cs.purdue.edu/" target="_blank" rel="noopener">Purdue CS</a>
+        </figcaption>
+      </figure>
+    </section>
 
-    <!--===== SCROLL REVEAL =====-->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <!-- ===== ABOUT ===== -->
+    <section class="section wrap" id="about">
+      <header class="section__head reveal">
+        <span class="section__num">01</span>
+        <h2 class="section__title">About</h2>
+      </header>
 
-    <!--===== MAIN JS =====-->
-    <script src="assets/js/main.js"></script>
+      <div class="about">
+        <div class="about__text reveal">
+          <p>
+            I'm a Ph.D. candidate in the <a class="link" href="https://www.cs.purdue.edu/xrlab/" target="_blank" rel="noopener">Extended Reality Lab</a>
+            at Purdue University, advised by <a class="link" href="https://www.cs.purdue.edu/homes/popescu/" target="_blank" rel="noopener">Dr. Voicu Popescu</a>.
+          </p>
+          <p>
+            My research looks at how virtual, augmented and mixed reality can make remote participation feel natural.
+            That means placing remote students into the empty seats of a real classroom, giving remote members a place
+            at the study group table, and removing the headset from view so collaborators can see each other's faces.
+          </p>
+        </div>
+
+        <ol class="timeline reveal">
+          <li>
+            <span class="timeline__when">2022 – now</span>
+            <span class="timeline__what">Ph.D., Computer Science</span>
+            <span class="timeline__where">Purdue University</span>
+          </li>
+          <li>
+            <span class="timeline__when">2018 – 2021</span>
+            <span class="timeline__what">B.Sc., Computer Science &amp; Data Science</span>
+            <span class="timeline__where">University of Wisconsin–Madison · Game Design certificate</span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== PUBLICATIONS ===== -->
+    <section class="section wrap" id="publications">
+      <header class="section__head reveal">
+        <span class="section__num">02</span>
+        <h2 class="section__title">Publications</h2>
+      </header>
+
+      <!--
+        HOW TO ADD A PAPER
+        Copy one <article class="pub">…</article> block and edit it.
+        - Thumbnail: put a 4:3 image in assets/img/pubs/ and point the <img> at it.
+          With no image yet, use the <div class="pub__thumb pub__thumb--type"> placeholder instead.
+        - Wrap your own name in <b class="me">…</b> when you are first author,
+          or <b class="me me--co">…</b> when you are a co-author.
+        - Links: delete any you don't have.
+      -->
+
+      <div class="pubs">
+
+        <article class="pub reveal">
+          <a class="pub__thumb pub__thumb--type pub__thumb--light" href="https://ieeexplore.ieee.org/abstract/document/11755438" target="_blank" rel="noopener" aria-label="Read the eye contact paper on IEEE Xplore"><span>Eye Contact</span></a>
+          <div class="pub__body">
+            <div class="pub__meta">
+              <span class="venue">IEEE TVCG</span>
+              <span class="pub__year">2026</span>
+            </div>
+            <h3 class="pub__title">Eye Contact Detectability Thresholds for Mixed Reality Telepresence</h3>
+            <p class="pub__authors"><span style="white-space:nowrap">Raquel T. Cabrera-Araya</span>, <b class="me me--co">Siyu Huang</b>, Walter Murphy, Anitha Chennamaneni, Voicu Popescu, <span style="white-space:nowrap">Edgar Rojas-Muñoz</span></p>
+            <p class="pub__venue">IEEE Transactions on Visualization and Computer Graphics, early access</p>
+            <div class="pub__links">
+              <a class="chip" href="https://ieeexplore.ieee.org/abstract/document/11755438" target="_blank" rel="noopener">Paper</a>
+              <a class="chip" href="https://doi.org/10.1109/TVCG.2026.3747457" target="_blank" rel="noopener">DOI</a>
+              <button class="chip chip--bib" type="button" aria-expanded="false" aria-controls="bib-eyecontact">BibTeX</button>
+            </div>
+            <div class="bib" id="bib-eyecontact" hidden>
+              <pre><code>@article{cabreraaraya2026eyecontact,
+  title     = {Eye Contact Detectability Thresholds for Mixed Reality Telepresence},
+  author    = {Cabrera-Araya, Raquel T. and Huang, Siyu and Murphy, Walter and
+               Chennamaneni, Anitha and Popescu, Voicu and Rojas-Mu{\~n}oz, Edgar},
+  journal   = {IEEE Transactions on Visualization and Computer Graphics},
+  pages     = {1--11},
+  publisher = {IEEE},
+  year      = {2026},
+  doi       = {10.1109/TVCG.2026.3747457}
+}</code></pre>
+              <button class="bib__copy" type="button">Copy</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- UsherXR: author order from Prof. Popescu's CV (Liu, Huang, Popescu). TODO: add DOI/PDF link once available. -->
+        <article class="pub reveal">
+          <div class="pub__thumb pub__thumb--type" aria-hidden="true"><span>UsherXR</span></div>
+          <div class="pub__body">
+            <div class="pub__meta">
+              <span class="venue">GRIVAPP 2026</span>
+              <span class="pub__year">2026</span>
+            </div>
+            <h3 class="pub__title">UsherXR: Showing Remote Students to their Classroom Seats</h3>
+            <p class="pub__authors">Franklin Liu, <b class="me me--co">Siyu Huang</b>, Voicu Popescu</p>
+            <p class="pub__venue">21st International Conference on Computer Graphics, Interaction and Visualization Theory and Applications (GRIVAPP)</p>
+            <div class="pub__links">
+              <button class="chip chip--bib" type="button" aria-expanded="false" aria-controls="bib-usherxr">BibTeX</button>
+            </div>
+            <div class="bib" id="bib-usherxr" hidden>
+              <pre><code>@inproceedings{liu2026usherxr,
+  title     = {UsherXR: Showing Remote Students to their Classroom Seats},
+  author    = {Liu, Franklin and Huang, Siyu and Popescu, Voicu},
+  booktitle = {Proceedings of the 21st International Conference on Computer Graphics,
+               Interaction and Visualization Theory and Applications (GRIVAPP)},
+  year      = {2026}
+}</code></pre>
+              <button class="bib__copy" type="button">Copy</button>
+            </div>
+          </div>
+        </article>
+
+        <!-- TODO: confirm the author list for Buenas and add its DOI/PDF link, then replace "et al." -->
+        <article class="pub reveal">
+          <div class="pub__thumb pub__thumb--type pub__thumb--alt" aria-hidden="true"><span>Buenas</span></div>
+          <div class="pub__body">
+            <div class="pub__meta">
+              <span class="venue">IEEE VRW 2025</span>
+              <span class="pub__year">2025</span>
+            </div>
+            <h3 class="pub__title">Buenas: Giving Everyone a Seat at the Study Group Table</h3>
+            <p class="pub__authors"><b class="me">Siyu Huang</b> et al.</p>
+            <p class="pub__venue">2025 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)</p>
+            <div class="pub__links">
+              <button class="chip chip--bib" type="button" aria-expanded="false" aria-controls="bib-buenas">BibTeX</button>
+            </div>
+            <div class="bib" id="bib-buenas" hidden>
+              <pre><code>@inproceedings{huang2025buenas,
+  title     = {Buenas: Giving Everyone a Seat at the Study Group Table},
+  author    = {Huang, Siyu and others},
+  booktitle = {2025 IEEE Conference on Virtual Reality and 3D User Interfaces
+               Abstracts and Workshops (VRW)},
+  publisher = {IEEE},
+  year      = {2025}
+}</code></pre>
+              <button class="bib__copy" type="button">Copy</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub reveal">
+          <a class="pub__thumb" href="HyperXRC_compressed.mp4" target="_blank" rel="noopener" aria-label="Watch the HyperXRC video">
+            <img src="assets/img/pubs/hyperxrc.jpg" width="800" height="600" loading="lazy"
+                 alt="Instructor's XR headset view of a lecture hall with remote students shown on virtual banners near the ceiling">
+            <span class="pub__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg></span>
+          </a>
+          <div class="pub__body">
+            <div class="pub__meta">
+              <span class="venue">IEEE VR 2024</span>
+              <span class="pub__year">2024</span>
+            </div>
+            <h3 class="pub__title">HyperXRC: Hybrid In-Person + Remote Extended Reality Classroom – A Design Study</h3>
+            <p class="pub__authors"><b class="me">Siyu Huang</b>, Voicu Popescu</p>
+            <p class="pub__venue">2024 IEEE Conference on Virtual Reality and 3D User Interfaces (VR), pp. 609–618</p>
+            <div class="pub__links">
+              <a class="chip" href="https://cs.purdue.edu/cgvlab/www/resources/papers/Huang-IEEEVR-2024-HyperXRC.pdf" target="_blank" rel="noopener">PDF</a>
+              <a class="chip" href="HyperXRC_compressed.mp4" target="_blank" rel="noopener">Video</a>
+              <a class="chip" href="https://doi.org/10.1109/VR58804.2024.00081" target="_blank" rel="noopener">DOI</a>
+              <button class="chip chip--bib" type="button" aria-expanded="false" aria-controls="bib-hyperxrc">BibTeX</button>
+            </div>
+            <div class="bib" id="bib-hyperxrc" hidden>
+              <pre><code>@inproceedings{huang2024hyperxrc,
+  title     = {HyperXRC: Hybrid In-Person + Remote Extended Reality Classroom --
+               A Design Study},
+  author    = {Huang, Siyu and Popescu, Voicu},
+  booktitle = {2024 IEEE Conference Virtual Reality and 3D User Interfaces (VR)},
+  pages     = {609--618},
+  publisher = {IEEE},
+  year      = {2024},
+  doi       = {10.1109/VR58804.2024.00081}
+}</code></pre>
+              <button class="bib__copy" type="button">Copy</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="pub reveal">
+          <a class="pub__thumb" href="https://iopscience.iop.org/article/10.1088/1742-6596/2547/1/012013/pdf" target="_blank" rel="noopener" aria-label="Read the t-SNE paper">
+            <img src="assets/img/pubs/tsne.jpg" width="800" height="600" loading="lazy"
+                 alt="t-SNE scatter plot separating two clusters of pavement image features, in orange and black">
+          </a>
+          <div class="pub__body">
+            <div class="pub__meta">
+              <span class="venue">J. Phys.: Conf. Ser.</span>
+              <span class="pub__year">2023</span>
+            </div>
+            <h3 class="pub__title">Image Data Visualization Using t-SNE for Urban Pavement Disease Recognition</h3>
+            <p class="pub__authors"><b class="me">Siyu Huang</b></p>
+            <p class="pub__venue">Journal of Physics: Conference Series, Vol. 2547, No. 1, 012013. IOP Publishing</p>
+            <div class="pub__links">
+              <a class="chip" href="https://iopscience.iop.org/article/10.1088/1742-6596/2547/1/012013/pdf" target="_blank" rel="noopener">PDF</a>
+              <a class="chip" href="https://doi.org/10.1088/1742-6596/2547/1/012013" target="_blank" rel="noopener">DOI</a>
+              <button class="chip chip--bib" type="button" aria-expanded="false" aria-controls="bib-tsne">BibTeX</button>
+            </div>
+            <div class="bib" id="bib-tsne" hidden>
+              <pre><code>@article{huang2023tsne,
+  title     = {Image Data Visualization Using t-SNE for Urban Pavement
+               Disease Recognition},
+  author    = {Huang, Siyu},
+  journal   = {Journal of Physics: Conference Series},
+  volume    = {2547},
+  number    = {1},
+  pages     = {012013},
+  publisher = {IOP Publishing},
+  year      = {2023},
+  doi       = {10.1088/1742-6596/2547/1/012013}
+}</code></pre>
+              <button class="bib__copy" type="button">Copy</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="section wrap" id="contact">
+      <div class="contact reveal">
+        <span class="section__num section__num--light">03</span>
+        <h2 class="contact__title">Let's build something<br>people can step into.</h2>
+        <p class="contact__lede">Happy to chat about XR, remote collaboration, or research collaborations.</p>
+        <div class="contact__links">
+          <a class="btn btn--light" href="mailto:huan1882@purdue.edu">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M4 7l8 6 8-6"/></svg>
+            huan1882@purdue.edu
+          </a>
+          <a class="btn btn--outline-light" href="Resume.pdf" target="_blank" rel="noopener">CV (PDF)</a>
+          <a class="btn btn--outline-light" href="https://www.cs.purdue.edu/xrlab/" target="_blank" rel="noopener">XR Lab</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <span>© <span id="year">2026</span> Siyu Huang</span>
+    <a href="#top" class="footer__top">Back to top ↑</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
 </body>
-
 </html>
